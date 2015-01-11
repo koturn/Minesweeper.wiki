@@ -1,0 +1,1 @@
+This wiki page stores screenshots of [Minesweeper](https://github.com/koturn/Minesweeper)
