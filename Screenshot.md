@@ -3,4 +3,4 @@ This wiki page stores screenshots of [Minesweeper](https://github.com/koturn/Min
 
 #### Screenshot of Minesweeper
 
-![minesweeper.png](https://raw.githubusercontent.com/wiki/koturn/Minesweeper/image/minesweeper.gif)
+![minesweeper.gif](https://raw.githubusercontent.com/wiki/koturn/Minesweeper/image/minesweeper.gif)
